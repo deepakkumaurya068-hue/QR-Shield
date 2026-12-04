@@ -43,4 +43,5 @@ Upload the images from the `test_qr` folder. They contain only fake or example a
 - Built for educational purposes
 
 ## Author
-Your Name
+Deepak Maurya
+
