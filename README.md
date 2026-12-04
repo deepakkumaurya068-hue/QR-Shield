@@ -29,6 +29,11 @@ Open `http://127.0.0.1:5000` in your browser. Upload a QR image, or click **Star
 python make_test_qr.py
 ```
 Upload the images from the `test_qr` folder. They contain only fake or example addresses.
+## Live Demo
+[Open QR Shield](https://aapka-app.onrender.com)
+
+Note: Free hosting par pehli baar khulne mein thoda time lag sakta hai.
+Apne personal payment ya Wi-Fi QR upload na karein.
 
 ## How It Works
 1. The QR code is decoded from an image or camera frame
